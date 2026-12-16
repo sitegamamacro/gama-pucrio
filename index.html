@@ -1399,6 +1399,7 @@
           <li><button class="tab-btn" data-tab="relatorios" onclick="switchTab('relatorios')"><span data-i18n="tab-relatorios">Relatórios</span></button></li>
           <li><button class="tab-btn" data-tab="ps" onclick="switchTab('ps')"><span data-i18n="tab-ps">PS</span></button></li>
           <li><button class="tab-btn" data-tab="equipe" onclick="switchTab('equipe')"><span data-i18n="tab-equipe">Equipe</span></button></li>
+          <li><button class="tab-btn" data-tab="alumni" onclick="switchTab('alumni')"><span data-i18n="tab-alumni">Alumni</span></button></li>
           <li><button class="tab-btn" data-tab="contato" onclick="switchTab('contato')"><span data-i18n="tab-contato">Contato</span></button></li>
         </ul>
       </nav>
@@ -1440,6 +1441,9 @@
       </button>
       <button class="drawer-item-btn" data-tab="equipe" onclick="drawerSwitchTab('equipe')">
         <span data-i18n="tab-equipe">Nossa Equipe</span> <span>→</span>
+      </button>
+      <button class="drawer-item-btn" data-tab="alumni" onclick="drawerSwitchTab('alumni')">
+        <span data-i18n="tab-alumni">Alumni</span> <span>→</span>
       </button>
       <button class="drawer-item-btn" data-tab="contato" onclick="drawerSwitchTab('contato')">
         <span data-i18n="tab-contato">Contato</span> <span>→</span>
@@ -1987,6 +1991,50 @@
         </div>
       </div>
     </div>
+
+        <div class="tab-panel" id="tab-alumni">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="alumni-eyebrow">Histórico</p>
+          <h2 class="section-title" data-i18n="alumni-title">Alumni</h2>
+        </div>
+
+        <div class="diretoria-bloco">
+          <p class="diretoria-label"><span data-i18n="dir-presidencia">Presidência</span></p>
+          <div class="equipe-grid">
+            <div class="membro-card"><div class="membro-avatar">N</div><div class="membro-info"><p class="membro-name">Nome Sobrenome</p><p class="membro-role">Presidente · 26.1</p><p class="membro-period">Onde está hoje</p></div></div>
+          </div>
+        </div>
+
+        <div class="diretoria-bloco">
+          <p class="diretoria-label"><span>Vice-Presidência</span></p>
+          <div class="equipe-grid">
+            <div class="membro-card"><div class="membro-avatar">N</div><div class="membro-info"><p class="membro-name">Nome Sobrenome</p><p class="membro-role">Vice-Presidente · 26.1</p><p class="membro-period">Onde está hoje</p></div></div>
+          </div>
+        </div>
+
+        <div class="diretoria-bloco">
+          <p class="diretoria-label"><span data-i18n="dir-conjuntura">Diretoria de Conjuntura</span></p>
+          <div class="equipe-grid">
+            <div class="membro-card"><div class="membro-avatar">N</div><div class="membro-info"><p class="membro-name">Nome Sobrenome</p><p class="membro-role">Diretor(a) · 26.1</p><p class="membro-period">Onde está hoje</p></div></div>
+          </div>
+        </div>
+
+        <div class="diretoria-bloco">
+          <p class="diretoria-label"><span data-i18n="dir-pessoas">Diretoria de Pessoas</span></p>
+          <div class="equipe-grid">
+            <div class="membro-card"><div class="membro-avatar">N</div><div class="membro-info"><p class="membro-name">Nome Sobrenome</p><p class="membro-role">Diretor(a) · 26.1</p><p class="membro-period">Onde está hoje</p></div></div>
+          </div>
+        </div>
+
+        <div class="diretoria-bloco">
+          <p class="diretoria-label"><span data-i18n="dir-eventos">Diretoria de Eventos</span></p>
+          <div class="equipe-grid">
+            <div class="membro-card"><div class="membro-avatar">N</div><div class="membro-info"><p class="membro-name">Nome Sobrenome</p><p class="membro-role">Diretor(a) · 26.1</p><p class="membro-period">Onde está hoje</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
     
     <div class="tab-panel" id="tab-contato">
       <div class="container">
@@ -2073,6 +2121,9 @@
         "tab-equipe": "Equipe",
         "tab-contato": "Contato",
         "drawer-pdf": "Baixar Última Carta (Maio 2026)",
+        "tab-alumni": "Alumni",
+        "alumni-eyebrow": "Histórico",
+        "alumni-title": "Alumni",
         
         "hero-eyebrow": "PUC-Rio · Departamento de Economia",
         "hero-title": "Análise macroeconômica aplicada para fora da sala de aula.",
@@ -2203,6 +2254,9 @@
         "tab-equipe": "Team",
         "tab-contato": "Contact",
         "drawer-pdf": "Download Latest Letter (May 2026)",
+        "tab-alumni": "Alumni",
+        "alumni-eyebrow": "History",
+        "alumni-title": "Alumni",
         
         "hero-eyebrow": "PUC-Rio · Department of Economics",
         "hero-title": "Applied macroeconomic analysis beyond the classroom.",
